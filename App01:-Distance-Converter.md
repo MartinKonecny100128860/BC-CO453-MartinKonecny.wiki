@@ -38,10 +38,11 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/CO453App1-ActivityDiagram.png)
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/CO453MilesToFeet.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![ClassDiagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App01ClassDiagram.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
@@ -55,6 +56,8 @@ This should show a user entering an invalid number (a negative number or a numbe
 and the system display a sensible error message and prompts the user again.
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-InputErrorMessage8.png)
+
+![Negative Input](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-InputErrorMessage10.png)
 
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
@@ -81,31 +84,29 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest1.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | ok | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | ok | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok | |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| ok | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | ok |  |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | ok | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Extra units such as Kilometres, inches and yards could be added to this Distance Converter App which would make the app better in many different aspects such as usability. 
+2. Limitation - This app is fully functioning when being "ran" using visual studio, the limitation here is the UI. Some users might struggle to see the letters since I selected magenta font colour, the font it self is quiet small as well
+3. Improvement - This app could heavily benefit from fully working web front-end, the current web front end is working due to visual studio error where some packages are apparently missing.
+4. Extension - A method should be added, which will ask the user if they want to convert another unit right after converting their original unit. This would heavily benefit the usability aspect of this program. 
+5. Extension - Multi-Language extension, the app could be in top 3 most spoken languages to ensure everyone can use it.
