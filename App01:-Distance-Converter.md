@@ -89,19 +89,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 | ok | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 | ok | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | |
-
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | All good |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | All good |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | All good |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | All good |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | All good |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | All good |
+| 07 | Miles to Feet | miles = 1.0 | 5280 | 5280 | All good |
+| 08 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | All good |
+| 09 | Miles to Metres | metres = 1.0 | 1609.34 | 1609.34 | All good |
+| 10 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | All good |
+| 11 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | All good |
+| 12 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | All good |
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| ok | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | ok |  |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | ok | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| ok | All good |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | ok | All good |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | ok | All good |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
