@@ -111,7 +111,11 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Extra units such as Kilometres, inches and yards could be added to this Distance Converter App which would make the app better in many different aspects such as usability. 
-2. Limitation - This app is fully functioning when being "ran" using visual studio, the limitation here is the UI. Some users might struggle to see the letters since I selected magenta font colour, the font it self is quiet small as well
+
+2. Limitation - This app is fully functioning when being "ran" using visual studio, the limitation here is the UI. Some users might struggle to read the letters since I selected magenta font colour, the font it self is quiet small as well.
+
 3. Improvement - This app could heavily benefit from fully working web front-end, the current web front end is working due to visual studio error where some packages are apparently missing.
+
 4. Extension - A method should be added, which will ask the user if they want to convert another unit right after converting their original unit. This would heavily benefit the usability aspect of this program. 
+
 5. Extension - Multi-Language extension, the app could be in top 3 most spoken languages to ensure everyone can use it.
