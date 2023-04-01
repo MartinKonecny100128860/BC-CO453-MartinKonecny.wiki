@@ -42,7 +42,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/CO453MilesToFeet.png)
 ### Class Diagram
-![ClassDiagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App01ClassDiagram.png)
+![ClassDiagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App01_Classes.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
