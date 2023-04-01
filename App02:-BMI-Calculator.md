@@ -44,7 +44,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Design
 ### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
+![Activity Diagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/CO453App2-ActivityDiagram.png)
 ### UML Class Diagram
 *The student should add a full class diagram here*
 ## Testing
@@ -57,32 +57,63 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI1-Underweight.png)
+
+*Metric Calculation*
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI1.1-Underweight.png) 
+
+*Imperial Calculation*
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI2-Normal.png) 
+ 
+*Metric* 
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI2.1-Normal.png) 
+
+*Imperial*
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI3-Overweight.png)  
+
+*metric*
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI3.1-Overweight.png) 
+
+*imperial*
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI4-Obese1.png)  
+   
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI4.1-Obese1.png) 
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI5-Obese2.png) 
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI5.1-Obese2.png)  
+  
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI6-Obese3.png)
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI6.1-Obese3.png)
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error1.png)  
+
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error2.png)      
 
 ### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+*Please replace or remove these web example screen shots*  
+  
+<img src="https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Web-SS-Imperial.png" width="1200" />    
+    
     
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
 ### Black Box **OR** Unit Tests 
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest2BMI.png)  
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension - A better BMI Option for children, toddlers and pregnant women
+2. Improvement - A better web experience with more messages and perhaps some factual information about health categories depending on a country.
+3. Improvement - This app could use some sort of database which would store users BMI over time to see if the user is getting healthier
+4. Improvement - This app could have an option to go back if the user accidently mistyped their height/weight
+5. Limitation - Currently this app doesn't have a function / method that would return the user back to "select metric / imperial" units instead as soon as the user gets their bmi the app shuts down.
