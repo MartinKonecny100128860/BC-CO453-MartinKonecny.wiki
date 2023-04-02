@@ -66,7 +66,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *This screenshot shows the error message if the user inputs higher number than 100 in the input marks function*
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest3.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Function where the user is able to input new students and remove them.
