@@ -38,7 +38,7 @@ The user can:-
 
 ### UML: Class Diagram
 *to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App04_Classes.png)
 
 ## Testing
 *Just add a screen shot of the 9 features listed*
