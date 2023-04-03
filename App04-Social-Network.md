@@ -48,8 +48,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Be able to send videos in mp4 format
+2. Improvement - Ability to create and customize profile (i.e. add bio or change profile / header pictures)
+3. Improvement - Ability to start live stream video
+4. Improvement - Web front end for the better user experience
+5. Improvement - Ability to create a group chat between multiple users
