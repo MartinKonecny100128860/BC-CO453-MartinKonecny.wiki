@@ -46,39 +46,33 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 
-One Sample Conversion with valid data
+Sample conversion of of the three distance units
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test1-Basic.png)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceFeet.png)
 
-### Screen Shot 2 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceMeters.png)
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceMiles.png)
+
+### Screen Shot 2 & Screen Shot 3
+
+Entering an invalid choice of distance unit.
+If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 Entering an invalid distance. 
+
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-InputErrorMessage8.png)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceError.png)
 
-![Negative Input](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-InputErrorMessage10.png)
+The screenshot on the left prompts the user to select one of three options, if the user inputs anything other than 1, 2 or 3 an error message will appear
 
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+The screenshot on the right prompts the user to input the distance value, if the user inputs letters or negative numbers an error message will appear
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance7ErrorMessage.png)
 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance1.png)
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance2.png)
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance3.png)
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance4.png)
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance5.png)
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test2-Distance6.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
