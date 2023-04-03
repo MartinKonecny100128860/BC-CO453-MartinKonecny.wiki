@@ -55,52 +55,34 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-SS-1-2.png)  
 
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI1-Underweight.png)
+Screenshot 1 - Once the user starts the main program the user will then select BMI Calculator App and will be prompted with a selection between Metric and Imperial
 
-*Metric Calculation*
+Screenshot 2 - On this screenshot the user is able to input their height and weight in *metric units* (Centimetres and Kilograms.)
+Once the user inputs their values in the app will display the result with their index and a BMI which is rounded from the index as well as the category they are in i.e underweight, normal range, overweight, obese etc.) 
+Bame and Health messages are also displayed under the actual BMI. 
 
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI1.1-Underweight.png) 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-SS-3-4.png)  
 
-*Imperial Calculation*
+*NEEDS FIXING WRONG SCREENSHOT*
 
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI2-Normal.png) 
- 
-*Metric* 
+Screenshot 3 - On this screenshot the user is able to input their height and weight in *imperial units* (Feet, Inches, Stones & Pounds.)
+Once the user inputs their values in the app will display the result with their index and a BMI which is rounded from the index as well as the category they are in i.e underweight, normal range, overweight, obese etc). 
+Bame and Health messages are also displayed under the actual BMI.
 
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI2.1-Normal.png) 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error.png)
 
-*Imperial*
+Screenshot 5 -This screenshot shows an error message. If the user inputs any other choice than 1 and 2 an error message will appear and the user will be prompted to make a selection again.
 
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI3-Overweight.png)  
+Screenshot 6 - This screenshot shows another error message. Once the user makes selection between metric and imperial units they will be prompted to enter their height and weight, if the user inputs anything other than numbers an error (i.e. letters, symbols and negative numbers) message will appear and the user will be prompted to try again
 
-*metric*
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI3.1-Overweight.png) 
-
-*imperial*
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI4-Obese1.png)  
-   
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI4.1-Obese1.png) 
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI5-Obese2.png) 
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI5.1-Obese2.png)  
-  
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI6-Obese3.png)
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test3-BMI6.1-Obese3.png)
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error1.png)  
-
-![Underweight 1](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error2.png)      
 
 ### Web Screen Shots 
-*Please replace or remove these web example screen shots*  
   
-<img src="https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Web-SS-Imperial.png" width="1200" />    
+<img src="https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Web-SS-Imperial.png" width="1200" /> 
+
+This web screenshot shows my web front end, the first image from the left shows the main menu / index page where the user is able to select an app by clicking on the button. Middle image shows the user inputting their height and weight. Third image from the right shows another page displaying the bmi as well as the health / bame message.   
     
     
 ### BMI Chart Used
