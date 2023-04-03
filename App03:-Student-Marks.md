@@ -31,39 +31,29 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM1-InputMarks.png)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SM-SS1-3.png)
 
-*This screenshots shows the menu as well as the user assigning grades to each student*
+Screenshot 1 - Option 1 prompts the user to enter a mark between 0-100 to each student. The mark is then stored and displayed with the next student name displaying underneath the previous one. Once all 10 students have a mark assigned the user is able to select from a menu of different options.
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM2-OutputGrade.png)
+Screenshot 2 - Option 2 displays all 10 students alongside the grade they have achieved & how many marks they have out of 100. Once displayed the user is able to select from a menu of different options.
 
-*This screenshot shows the output of every students and the grade they received*
+Screenshot 3 - Option 3 displays all the statistics regarding the marks of the students, it shows the mean / average mark, lowest mark and highest mark. Once stats are displayed the user is able to select from a menu of different options.
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM3-OutputStats.png)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SM-SS4-6.png)
 
-*This screenshot shows the statistics for the grades*
+Screenshot 4 -  Option 4 displays the student grade profile, it shows the % and No. of students that achieved a certain grade. All 5 Grades are displayed. Once the grade profile is displayed the user is able to select from a menu of different options.
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM4-OutputGP.png)
+Screenshot 5 - Option 5 just displays the user’s input from option one which is all 10 students with the marks they achieved. Once the marks are displayed the user is able to select from a menu of different options.
 
-*This screenshot shows the grade profile of every grade achieved by student*
+Screenshot 6 - Option 6 exits the app, it takes the user back to the main program from which the user can select between 4 different apps. 
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM5-OutputMarks.png)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SM-ErrorMessages.png)
 
-*This screenshot shows the mark of every student*
+Screenshot 7 - This screenshots shows an error message if the user inputs any number other than 1-6 in the main menu section of the app. The user is then prompted to try again.
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM6-Exit.png)
+Screenshot 8 - This screenshots shows another error message if the user inputs a number over 100 in the “Input Marks” option. The user is then prompted to try again.
 
-*This screenshot shows the exit function to the main program*
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM7-Error1-UH.png)
-
-*This screenshot shows the error message if the user selects option other than 1-6 in the student marks menu*
-
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Test4-SM8-Error2-IM.png)
-
-*This screenshot shows the error message if the user inputs higher number than 100 in the input marks function*
 
 ### Results of Unit Testing
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest3.png)
