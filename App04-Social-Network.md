@@ -41,7 +41,7 @@ The user can:-
 ![Class Diagram](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App04_Classes.png)
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SN-Output.png)
 
 ### Black Box Testing
 *NONE*
