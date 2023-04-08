@@ -10,7 +10,7 @@ Personally I am not aiming to be a programmer / developer. I am more interested 
 1. [App01: Distance Converter](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App01:-Distance-Converter)
 2. [App02: BMI Calculator](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App02:-BMI-Calculator)
 3. [App03: Student Marks](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App03:-Student-Marks)
-4. [App04: Social Network](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App04:-BMI-Social-Network)
+4. [App04: Social Network](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App04-Social-Network)
 5. [App05: RPS Game]()
 
 
