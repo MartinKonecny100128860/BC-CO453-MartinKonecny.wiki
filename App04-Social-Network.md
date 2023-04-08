@@ -47,11 +47,13 @@ Screenshot 1 - shows the running of the code, one the user makes a selection for
 
 Screenshot 2 - An error message, if the user selects a number other than 1 - 9 an error message will appear and the user will be prompted to try again. 
 
+
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SN-Message-Pic.png)
 
 Screenshot 3 - Post a message function the user is prompted to insert their username and input their message they want to post. Once a message is posted a heading will be displayed informing the user the message was posted. The user can then select from another option. 
 
 Screenshot 4 - Post an image function the user is prompted to insert their username, image file name and input the caption for the image they want to post. Once the image is posted a heading will be displayed informing the user the image was posted. The user can then select from another option. 
+
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SN-Remove-RemoveError.png)
 
@@ -59,15 +61,18 @@ Screenshot 5 - Removing a post function. The user is prompted to input an ID of 
 
 Screenshot 6 - an error message will appear if the user inputs an ID which does not exist. The user will be prompted to start again. 
 
+
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DisplayAllAuthor.png)
 
 Screenshot 7 - Displays all posts which were posted on social network app. 
 
 Screenshot 8 - The user can input the name of the author they wish to display all posts by. 
 
+
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Comment.png)
 
-Screenshot 9 & 10 - Add a comment to an existing post. The user is prompted to input their username,followed by their comment. Once complete, all comments will get displayed and the user can select another option. 
+Screenshot 9 & 10 - Add a comment to an existing post. The user is prompted to input their username, followed by their comment. Once complete, all comments will get displayed and the user can select another option. 
+
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/SNLike.png)
 
