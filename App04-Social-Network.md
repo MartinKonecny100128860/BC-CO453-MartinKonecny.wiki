@@ -19,18 +19,18 @@ You must add any images to an **images** folder (the hmtl naming convention fold
 The application must be re-factored to use inheritance in order to avoid unecessary code duplication as shown in the class diagram.
 
 The user can:-
-1. Add a message Post to the list of posts.
-2. Add a photo or image Post to the list of posts.
-3. Display all the posts with likes
-4. Use inheritance for all posts
+1. Add a message Post to the list of posts. ✅
+2. Add a photo or image Post to the list of posts. ✅
+3. Display all the posts with likes ✅
+4. Use inheritance for all posts ✅
 ## Advanced Features
-5. Display all the posts of a particular author
-6. Remove a particular post.
-7. Add comments to a particular post.
-8. Like and unlike a particular post.
+5. Display all the posts of a particular author ✅
+6. Remove a particular post. ✅
+7. Add comments to a particular post. ✅
+8. Like and unlike a particular post. ✅
 ## Outstanding Features
-9. Web Version or Web Front End
-10. Save posts in a database
+9. Web Version or Web Front End ❌
+10. Save posts in a database ❌
 ## Design
 ### UML: Use Case Diagram 
 *to be replaced by the student*      
