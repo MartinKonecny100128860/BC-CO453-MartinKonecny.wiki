@@ -7,11 +7,11 @@
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    
 This application can be:-
 1. Console Application (C#/Java) ✅
-2. Windows Forms Desktop Application. ❌
-3. ASP.NET Web Forms Applications. ❌
-4. ASP.NET Web Application (MVC, Razor or Blazor) ❌
-5. Xamarin Forms Application. ❌     
-6. Java Desktop Application ❌   
+2. Windows Forms Desktop Application. ❎
+3. ASP.NET Web Forms Applications. ❎
+4. ASP.NET Web Application (MVC, Razor or Blazor) ❎
+5. Xamarin Forms Application. ❎     
+6. Java Desktop Application ❎   
  
 Rock paper scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock", "paper", and "scissors".
 
