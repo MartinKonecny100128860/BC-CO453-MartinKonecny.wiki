@@ -34,7 +34,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 13. A Mobile Phone App version of the distance converter ✅
 or
-14. A console version that offers a choice of at least 6 different units of length 
+14. A console version that offers a choice of at least 6 different units of length ❌ 
 ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
