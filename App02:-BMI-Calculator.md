@@ -9,11 +9,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. BAME: Black, Asian and other minority ethnic groups.
 
 ## Basic Features (aprox. 45%)
-1. Output a heading and a introduction explaining the application
-2. Prompts the use to enter their weight and height.
-3. Calculates and displays their BMI value.
+1. Output a heading and a introduction explaining the application ✅
+2. Prompts the use to enter their weight and height. ✅
+3. Calculates and displays their BMI value. ✅
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-6. Outputs the WHO (World Health Organisation) weight status as illustrated below
+6. Outputs the WHO (World Health Organisation) weight status as illustrated below ❌
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
@@ -25,22 +25,22 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 
 ## Advanced Features (75%)
-4. Allows users a choice of imperial units or metric units        
+4. Allows users a choice of imperial units or metric units ✅      
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
-5. Calculates and displays their BMI value in imperial or metric.
+5. Calculates and displays their BMI value in imperial or metric.✅
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-7. Add code to your project so that the use can choose between App01 and App02
-8. Displays a message explaining to BAME groups their extra risks.
-9. Outputs error message when an invalid number is entered
-10. Outputs an error message when an invalid choice is entered
+7. Add code to your project so that the use can choose between App01 and App02 ✅
+8. Displays a message explaining to BAME groups their extra risks. ✅
+9. Outputs error message when an invalid number is entered ✅
+10. Outputs an error message when an invalid choice is entered ✅
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
 ## Outstanding Features (85%)
-11. A Mobile Phone App version of the calculator or
-12. Adding adjustments for BAME, and Children
+11. A Mobile Phone App version of the calculator ✅
+12. Adding adjustments for BAME, and Children ❌
 
 ## Design
 ### UML Activity Diagram
