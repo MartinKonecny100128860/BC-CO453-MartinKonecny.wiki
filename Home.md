@@ -11,6 +11,6 @@ Personally I am not aiming to be a programmer / developer. I am more interested 
 2. [App02: BMI Calculator](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App02:-BMI-Calculator)
 3. [App03: Student Marks](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App03:-Student-Marks)
 4. [App04: Social Network](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App04-Social-Network)
-5. [App05: RPS Game]()
+5. [App05: RPS Game](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App06-R-P-S-Game)
 
 
