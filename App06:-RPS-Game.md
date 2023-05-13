@@ -6,32 +6,32 @@
   
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    
 This application can be:-
-1. Console Application (C#/Java)
-2. Windows Forms Desktop Application.
-3. ASP.NET Web Forms Applications.
-4. ASP.NET Web Application (MVC, Razor or Blazor)
-5. Xamarin Forms Application.     
-6. Java Desktop Application     
+1. Console Application (C#/Java) ✅
+2. Windows Forms Desktop Application. ❌
+3. ASP.NET Web Forms Applications. ❌
+4. ASP.NET Web Application (MVC, Razor or Blazor) ❌
+5. Xamarin Forms Application. ❌     
+6. Java Desktop Application ❌   
  
 Rock paper scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock", "paper", and "scissors".
 
 [C# Graphical User Interface Tutorial](http://csharp.net-informations.com/gui/gui_tutorial.htm)
 ## Basic Features
 The application should:
-1. Display a suitable application heading
-2. Allow the player to enter their name and how many rounds make up one game
-3. Let the player select between Rock, Paper and Scissors
-4. Randomly selects between Rock, Paper and Scissors
-5. Update the game score at the end of each round.
+1. Display a suitable application heading ✅
+2. Allow the player to enter their name and how many rounds make up one game ✅
+3. Let the player select between Rock, Paper and Scissors ✅
+4. Randomly selects between Rock, Paper and Scissors ✅
+5. Update the game score at the end of each round. ✅
 
 ## Advanced Features
-6. Display who the winner is at the end of a game.
-7. Ask the player at the end of a game if they want to play again.
-8. Restart the game if required.
+6. Display who the winner is at the end of a game. ✅
+7. Ask the player at the end of a game if they want to play again. ✅
+8. Restart the game if required. ❌
 
 ## Outstanding Features
-9. High Score Table
-10. Two Human Player Version 
+9. High Score Table ❌
+10. Two Human Player Version ❌
       
 ## Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
