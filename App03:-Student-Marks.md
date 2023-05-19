@@ -9,8 +9,8 @@ The first version of this application will allow a tutor to enter a single mark 
 4. Calculate and display the mean mark, the minimum mark and the maximum mark ✅
 5. Calculate and display a grade profile (the percentage of students obtaining each grade) ✅     
 ## Outstanding Features
-6. A Mobile phone version of the App which can save, open and edit the student and their marks ❌
-7. Add code to display the student grades as a pie chart. ❌
+6. A Mobile phone version of the App which can save, open and edit the student and their marks ✅
+7. Add code to display the student grades as a pie chart. ✅
 
 [Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
 
