@@ -13,7 +13,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Prompts the use to enter their weight and height. ✅
 3. Calculates and displays their BMI value. ✅
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-6. Outputs the WHO (World Health Organisation) weight status as illustrated below ❌
+6. Outputs the WHO (World Health Organisation) weight status as illustrated below ✅
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
