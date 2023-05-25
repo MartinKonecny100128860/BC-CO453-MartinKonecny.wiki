@@ -70,7 +70,7 @@ The screenshot on the left prompts the user to select one of three options, if t
 
 The screenshot on the right prompts the user to input the distance value, if the user inputs letters or negative numbers an error message will appear
 
-![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/commit/d713e5bf604f2ceb0114678f3e2b424f2b70bdb0)
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceNewFeature.png)
 
 This screenshots shows a new feature I have added which prompts the user weather they want to convert again or exit to main menu.
 
@@ -113,8 +113,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 2. Limitation - This app is fully functioning when being "ran" using visual studio, the limitation here is the UI. Some users might struggle to read the letters since I selected magenta font colour, the font it self is quiet small as well.
 
-3. Improvement - This app could heavily benefit from fully working web front-end, the current web front end is working due to visual studio error where some packages are apparently missing.
+3. Improvement - This app could heavily benefit from fully working web front-end, the current web front end is NOT working due to visual studio error where some packages are apparently missing.
 
-4. Extension - A method should be added, which will ask the user if they want to convert another unit right after converting their original unit. This would heavily benefit the usability aspect of this program. 
+4. Extension - A method should be added, which will ask the user if they want to convert another unit right after converting their original unit. This would heavily benefit the usability aspect of this program. (THIS EXTENSION WAS JUST ADDED 25/05/2023)
+
+4.1. Improvement - Further input validation for instance if the user selects to convert from feet to feet they should get an error message. 
 
 5. Extension - Multi-Language extension, the app could be in top 3 most spoken languages to ensure everyone can use it.
+
+
