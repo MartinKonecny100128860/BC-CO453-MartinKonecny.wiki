@@ -54,6 +54,17 @@ Screenshot 7 - This screenshots shows an error message if the user inputs any nu
 
 Screenshot 8 - This screenshots shows another error message if the user inputs a number over 100 in the “Input Marks” option. The user is then prompted to try again.
 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App03-Create.png)
+
+Web version which allows the user to add a new student and their mark. The app automatically calculates the students grade.
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App03-Delete.png)
+
+Web version - the user is able to delete the student from the database.
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App03-Edit.png)
+
+Web version - User is able to edit student mark and update the databse.
 
 ### Results of Unit Testing
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest3.png)
