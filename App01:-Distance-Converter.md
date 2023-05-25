@@ -70,6 +70,9 @@ The screenshot on the left prompts the user to select one of three options, if t
 
 The screenshot on the right prompts the user to input the distance value, if the user inputs letters or negative numbers an error message will appear
 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/commit/d713e5bf604f2ceb0114678f3e2b424f2b70bdb0)
+
+This screenshots shows a new feature I have added which prompts the user weather they want to convert again or exit to main menu.
 
 ### Screen Shot 4
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceC..png)
