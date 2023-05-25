@@ -79,6 +79,8 @@ Screenshot 6 - This screenshot shows another error message. Once the user makes 
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMINewfeatureSS.png)
 
+Due to finishing all apps with a lot of time left I have decided to implement this feature on all the apps. This feature prompts the user weather they want to calculate their bmi again or exit to main menu.
+
 ### Web Screen Shots 
   
 <img src="https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Web-SS-Imperial.png" width="1200" /> 
