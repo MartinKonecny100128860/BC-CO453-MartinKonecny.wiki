@@ -72,8 +72,9 @@ The screenshot on the right prompts the user to input the distance value, if the
 
 
 ### Screen Shot 4
-Screen shots showing that the outstanding features are working
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/DistanceC..png)
 
+The feature doesn't work due to an error with my visual studio. Each time the user clicks on calculate the page refreshes without result.
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
