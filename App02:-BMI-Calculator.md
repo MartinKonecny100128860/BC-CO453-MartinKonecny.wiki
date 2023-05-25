@@ -77,6 +77,7 @@ Screenshot 5 -This screenshot shows an error message. If the user inputs any oth
 
 Screenshot 6 - This screenshot shows another error message. Once the user makes selection between metric and imperial units they will be prompted to enter their height and weight, if the user inputs anything other than numbers an error (i.e. letters, symbols and negative numbers) message will appear and the user will be prompted to try again
 
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMINewfeatureSS.png)
 
 ### Web Screen Shots 
   
