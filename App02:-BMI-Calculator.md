@@ -102,4 +102,5 @@ This web screenshot shows my web front end, the first image from the left shows 
 3. Improvement - This app could use some sort of database which would store users BMI over time to see if the user is getting healthier
 4. Improvement - This app could have an option to go back if the user accidently mistyped their height/weight
 5. Limitation - Currently this app doesn't have a function / method that would return the user back to "select metric / imperial" units instead as soon as the user gets their bmi the app shuts down. (THIS FEATURE WAS JUST ADDED 25/05/23)
+
 5.1 This application could be refactored further to improve the code quality.
