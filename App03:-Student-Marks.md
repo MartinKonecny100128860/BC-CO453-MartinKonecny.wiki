@@ -64,7 +64,11 @@ Web version - the user is able to delete the student from the database.
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App03-Edit.png)
 
-Web version - User is able to edit student mark and update the databse.
+Web version - User is able to edit student mark and update the database.
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Analyse.png)
+
+Web version - User is able to view extra stats and pie chart
 
 ### Results of Unit Testing
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest3.png)
