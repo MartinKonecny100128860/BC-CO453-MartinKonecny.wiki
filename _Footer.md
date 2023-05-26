@@ -1,1 +1,1 @@
-Burnley College University / Bucks New University | Bsc Hons Computing |CO453 Application Programming | Martin Konecny 
+Burnley College University / Bucks New University | Bsc Hons Computing | CO453 Application Programming | Martin Konecny 
