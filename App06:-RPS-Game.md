@@ -41,7 +41,18 @@ The application should:
 *This must be reverse engineered after coding is completed*
 ## Game Testing
 ### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App06_%20Screenshots_1-2.png)
+
+Screenshot 1 shows me the player winning a game against the computer.
+
+Screenshot 2 shows me the player loosing against the computer.
+
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App06_%20Screenshots_3-4.png)
+
+Screenshot 3 shows the middle of the game it shows what selection I've made and what selection the computer made
+
+Screenshot 4 shows the me winning the previous game and selecting to play the game again without shutting the app. It also shows computer winning 1 round and me having tie with computer the next round. 
+
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
