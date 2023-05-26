@@ -36,7 +36,15 @@ The application should:
 ## Game Use Case Diagram (20 Marks)
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App06-UseCase.png)
 ## Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App06UseDesc.png)
+
+Description: This game is an C# console app rock paper scissor game in which the user can play against computer.
+
+Attributes:
+playerName: Stands for the name the player decides to input in the game when asked
+yourScore: Stores the players score after each round
+npcScore: Stores the NPC’s (computers) score after each round
+
 ## Game Class Diagram (20 marks)
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/UseCaseapp06.png)
 ## Game Testing
