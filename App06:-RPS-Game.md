@@ -58,8 +58,8 @@ Screenshot 4 shows the me winning the previous game and selecting to play the ga
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Web front end would be great and more interactive
+2. Two human version would be huge improvement due to the fact that the game is boring with computer
+3. Highest score based on round won to make the game more challenging for each player
+4. In the game files given to me I have noticed method which draws rock, paper and scissor images using symbols having that in the console version would be phenomenal
+5. A function that would allow the player to restart the game if they want at the end of each round
