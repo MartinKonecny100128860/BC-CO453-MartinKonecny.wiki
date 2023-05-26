@@ -80,4 +80,4 @@ Web version - User is able to view extra stats and pie chart
 4. Improvement - Listing the outputs in order for example, listing the student names in alphabetical order, or outputting the grade from lowest to highest.
 5. Improvement - Web app - unfortunately I am unable to do so as I do not have database package due to visual studio error. *THIS WAS FIXED IN MAY 2023 USING BRAND NEW COMPUTER, THE ERROR WAS WITH VISUAL STUDIO AND FIREWALL*
 
-    5.1 - Improvement to web user interface. Make the site look more interactive. 
+  5.1 - Improvement to web user interface. Make the site look more interactive. 
