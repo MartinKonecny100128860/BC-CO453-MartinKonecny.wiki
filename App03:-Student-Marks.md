@@ -76,6 +76,7 @@ Web version - User is able to view extra stats and pie chart
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Function where the user is able to input new students and remove them.
 2. Improvement - Web app - unfortunately I am unable to do so as I do not have database package due to visual studio error. *THIS WAS FIXED IN MAY 2023 USING BRAND NEW COMPUTER*
+
 2.1 - Improvement to web user interface. Make the site look more interactive. 
 3. Improvement - Ability to edit student marks in case wrong mark was inputted. 
 4. Improvement - Username / password for security reason, so that these marks can be inputted by the authorised staff and not just anyone. 
