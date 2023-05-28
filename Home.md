@@ -6,6 +6,8 @@ Personally I am not aiming to be a programmer / developer. I am more interested 
 *This is by far my favourite module this year.*
 
 ## ISSUES WITH VISUAL STUDIO
+*As of writing this I have completed all of the apps*
+During this module I have encountered large number of issues with Visual Studio which made developing the applications a lot harder than they were supposed to be.
 
 ## C0453 Lesson - Fri w/ Andrew 2022 - 2023
 ## Course Work Assessment Part A
