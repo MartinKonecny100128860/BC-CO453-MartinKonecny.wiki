@@ -78,6 +78,9 @@ Screenshot 9 & 10 - Add a comment to an existing post. The user is prompted to i
 
 Screenshot 11 - The user is prompted to input an ID of a post they wish to like, once done the post will be liked.
 
+[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://youtu.be/DrXAEGsuHaA)
+***YouTube video I created which is showcasing the application and its features.***
+
 ### Black Box Testing
 *NONE / UNNECESSARY*
 
