@@ -106,7 +106,7 @@ This web screenshot shows my web front end, the first image from the left shows 
 4. Improvement - This app could have an option to go back if the user accidently mistyped their height/weight
 5. Improvement - This application could be refactored further to improve the code quality.
 
-### Issues and how they were tackled 
+### Issues and How They Were Tackled 
 There were no issues with this application. 
 
 ### Improvements Which Were Implemented
