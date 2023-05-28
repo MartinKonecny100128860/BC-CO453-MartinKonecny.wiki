@@ -104,7 +104,7 @@ This web screenshot shows my web front end, the first image from the left shows 
 2. Improvement - A better web experience with more messages and perhaps some factual information about health categories depending on a country.
 3. Improvement - This app could use some sort of database which would store users BMI over time to see if the user is getting healthier
 4. Improvement - This app could have an option to go back if the user accidently mistyped their height/weight
-5. This application could be refactored further to improve the code quality.
+5. Improvement - This application could be refactored further to improve the code quality.
 
 ### Issues and how they were tackled 
 There were no issues with this application. 
