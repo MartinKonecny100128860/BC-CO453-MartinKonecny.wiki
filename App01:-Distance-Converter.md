@@ -79,14 +79,16 @@ This screenshots shows a new feature I have added which prompts the user weather
 
 The feature doesn't work due to an error with my visual studio. Each time the user clicks on calculate the page refreshes without result.
 
+
+[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://youtu.be/maZ-uCAM1jg)
+*YouTube video showcasing all the features.*
+
+
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/ConsoleAppTest1.png)
-
-[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://youtu.be/maZ-uCAM1jg)
-YouTube video showcasing all the features.
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
