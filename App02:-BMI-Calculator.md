@@ -83,7 +83,7 @@ Due to finishing all apps with a lot of time left I have decided to implement th
 
 
 [![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://youtu.be/L1mTDIXmPcQ)
-
+***YouTube video I created which is showcasing the application and its features***
 ### Web Screen Shots 
   
 <img src="https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Web-SS-Imperial.png" width="1200" /> 
