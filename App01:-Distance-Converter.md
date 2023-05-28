@@ -124,7 +124,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 5. Extension - Multi-Language extension, the app could be in top 3 most spoken languages to ensure everyone can use it.
 
-### Issues and how they were tackled 
+### Issues and How They Were Tackled 
 The only issue I had was with the web version. For some odd reason I could not get it working. According to my research the issue was with visual studio 2022.
 
 ### Improvements Which Were Implemented
