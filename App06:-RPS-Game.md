@@ -66,8 +66,7 @@ Screenshot 4 shows the me winning the previous game and selecting to play the ga
 
 [![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App06.png)](https://www.youtube.com/watch?v=G2IF3qC9zHE)
 
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+***Please click on the above thumbnail to watch a video of me losing the game and winning the game.***
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
