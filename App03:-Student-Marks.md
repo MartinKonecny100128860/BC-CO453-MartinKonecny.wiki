@@ -84,7 +84,7 @@ Web version - User is able to view extra stats and pie chart
 4. Improvement - Listing the outputs in order for example, listing the student names in alphabetical order, or outputting the grade from lowest to highest.
 5. - Improvement to web user interface. Make the site look more interactive. 
 
-### Issues and how they were tackled 
+### Issues and How They Were Tackled 
 The web version of this application did not work. I have spent 5 weeks trying to fix it. I have tried deleting and re-installing visual studio, I have downloaded many different packages. I have also deleted and created "WebApps" project numerous times. 
 10 days before the deadline I discovered that the issue was with my computer not giving visual studio access permissions hence why the database did not work.
 This issue was fixed by me created new repository on a different computer. To view Student Marks Web Version source code visit this link.[App03 Web App Repository](https://github.com/MartinKonecny100128860/ConsoleAppsWebOnly/tree/master/WebApps)
