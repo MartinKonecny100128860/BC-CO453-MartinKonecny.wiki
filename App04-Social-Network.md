@@ -92,3 +92,9 @@ Screenshot 11 - The user is prompted to input an ID of a post they wish to like,
 3. Improvement - Ability to start live stream video
 4. Improvement - Web front end for the better user experience
 5. Improvement - Ability to create a group chat between multiple users
+
+### Issues and How They Were Tackled 
+No issues when developing this app
+
+### Improvements Which Were Implemented
+None
