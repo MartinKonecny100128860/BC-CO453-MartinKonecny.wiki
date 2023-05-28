@@ -3,11 +3,7 @@ This wiki page is a form of documentation for my Console App Projects Assignment
 ## Course: Bsc Hons Computing
 Personally I am not aiming to be a programmer / developer. I am more interested in Networking & Cybersecurity but I have to admit, I am really enjoying this specific module, I am not good at programming whatsoever but I find it very challenging as well as rewarding when I manage to fix an error within an app or when the app is fully functional.
 
-*This is by far my favourite module this year.*
-
-## ISSUES WITH VISUAL STUDIO
-*As of writing this I have completed all of the apps*
-During this module I have encountered large number of issues with Visual Studio which made developing the applications a lot harder than they were supposed to be.
+***This is by far my favourite module this year.***
 
 ## C0453 Lesson - Fri w/ Andrew 2022 - 2023
 ## Course Work Assessment Part A
