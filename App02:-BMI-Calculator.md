@@ -65,11 +65,11 @@ Bame and Health messages are also displayed under the actual BMI.
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-SS-3-4.png)  
 
-*NEEDS FIXING WRONG SCREENSHOT*
-
 Screenshot 3 - On this screenshot the user is able to input their height and weight in *imperial units* (Feet, Inches, Stones & Pounds.)
 Once the user inputs their values in the app will display the result with their index and a BMI which is rounded from the index as well as the category they are in i.e underweight, normal range, overweight, obese etc). 
 Bame and Health messages are also displayed under the actual BMI.
+
+Screenshot 4 - Error message
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/BMI-Error.png)
 
