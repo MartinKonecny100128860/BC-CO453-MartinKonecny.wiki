@@ -75,3 +75,9 @@ Screenshot 4 shows the me winning the previous game and selecting to play the ga
 3. Highest score based on round won to make the game more challenging for each player
 4. In the game files given to me I have noticed method which draws rock, paper and scissor images using symbols having that in the console version would be phenomenal
 5. A function that would allow the player to restart the game if they want at the end of each round
+
+### Issues and How They Were Tackled 
+Due to MonoGame not functioning properly on my Visual Studio I have decided to develop RPS Game. 
+
+### Improvements Which Were Implemented
+The user can either play again or exit the application at the end of the game
