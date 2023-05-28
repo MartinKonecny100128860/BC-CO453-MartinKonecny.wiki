@@ -62,8 +62,11 @@ Screenshot 3 shows the middle of the game it shows what selection I've made and 
 Screenshot 4 shows the me winning the previous game and selecting to play the game again without shutting the app. It also shows computer winning 1 round and me having tie with computer the next round. 
 
 ### Game Walkthrough (20 Marks awarded in Testing)
+![](https://www.youtube.com/watch?v=G2IF3qC9zHE)
+
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Web front end would be great and more interactive
