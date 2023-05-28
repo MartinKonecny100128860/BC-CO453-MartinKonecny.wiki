@@ -120,11 +120,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 3. Improvement - This app could heavily benefit from fully working web front-end, the current web front end is NOT working due to visual studio error where some packages are apparently missing.
 
-4. Extension - A method should be added, which will ask the user if they want to convert another unit right after converting their original unit. This would heavily benefit the usability aspect of this program. (THIS EXTENSION WAS JUST ADDED 25/05/2023)
-
-4.1. Improvement - Further input validation for instance if the user selects to convert from feet to feet they should get an error message. 
+4. Improvement - Further input validation for instance if the user selects to convert from feet to feet they should get an error message. 
 
 5. Extension - Multi-Language extension, the app could be in top 3 most spoken languages to ensure everyone can use it.
 
+### Issues and how they were tackled 
+The only issue I had was with the web version. For some odd reason I could not get it working. According to my research the issue was with visual studio 2022.
+
+### Improvements Which Were Implemented
+I have added a function which lets the user make a selection after conversion is complete. The user can either convert again or exit back to main console app selection.
 
 
