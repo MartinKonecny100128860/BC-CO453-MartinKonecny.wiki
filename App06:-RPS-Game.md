@@ -64,7 +64,7 @@ Screenshot 4 shows the me winning the previous game and selecting to play the ga
 ### Game Walkthrough (20 Marks awarded in Testing)
 ![](https://www.youtube.com/watch?v=G2IF3qC9zHE)
 
-[![](https://wallpaperaccess.com/full/140034.jpg)](https://www.youtube.com/watch?v=G2IF3qC9zHE)
+[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App06.png)](https://www.youtube.com/watch?v=G2IF3qC9zHE)
 
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
