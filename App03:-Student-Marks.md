@@ -54,7 +54,9 @@ Screenshot 7 - This screenshots shows an error message if the user inputs any nu
 
 Screenshot 8 - This screenshots shows another error message if the user inputs a number over 100 in the “Input Marks” option. The user is then prompted to try again.
 
-[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://studio.youtube.com/video/iCrUSPf37Ms/edit)
+[![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/Thumbnail-App01.png)](https://www.youtube.com/watch?v=iCrUSPf37Ms)
+
+***YouTube video I created which is showcasing the application and its features.***
 
 ![](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/blob/master/ConsoleAppProject/Images/App03-Create.png)
 
