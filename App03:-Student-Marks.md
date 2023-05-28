@@ -85,3 +85,11 @@ Web version - User is able to view extra stats and pie chart
 5. Improvement - Web app - unfortunately I am unable to do so as I do not have database package due to visual studio error. *THIS WAS FIXED IN MAY 2023 USING BRAND NEW COMPUTER, THE ERROR WAS WITH VISUAL STUDIO AND FIREWALL*
 
   5.1 - Improvement to web user interface. Make the site look more interactive. 
+
+### Issues and how they were tackled 
+The web version of this application did not work. I have spent 5 weeks trying to fix it. I have tried deleting and re-installing visual studio, I have downloaded many different packages. I have also deleted and created "WebApps" project numerous times. 
+10 days before the deadline I discovered that the issue was with my computer not giving visual studio access permissions hence why the database did not work.
+This issue was fixed by me created new repository on a different computer. To view Student Marks Web Version source code visit this link. (https://github.com/MartinKonecny100128860/ConsoleAppsWebOnly/tree/master/WebApps) 
+
+### Improvements Which Were Implemented
+None
