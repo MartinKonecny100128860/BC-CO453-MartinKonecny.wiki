@@ -5,6 +5,8 @@ Personally I am not aiming to be a programmer / developer. I am more interested 
 
 *This is by far my favourite module this year.*
 
+## ISSUES WITH VISUAL STUDIO
+
 ## C0453 Lesson - Fri w/ Andrew 2022 - 2023
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App01:-Distance-Converter)
