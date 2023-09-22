@@ -17,6 +17,6 @@ Personally I am not aiming to be a programmer / developer. I am more interested 
 4. [App04: Social Network](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App04-Social-Network)
 5. [App06: RPS Game](https://github.com/MartinKonecny100128860/BC-CO453-MartinKonecny/wiki/App06:-RPS-Game)
  
-## Results For This Module
+## My Results for CO453 Application Programming
 
-***78/100 - A*** 
+*** Pass 78/100 (A) - Excellent *** 
